@@ -60,6 +60,17 @@ data and verifiers. The strongest falsification target is the KSR-47
 large-effect contrast (MDE > SESOI) and the KSR-52 corpus/held-out motif
 distribution. Reproduction instructions are in each repo.
 
+
+## New mechanism — sparse linear+pairwise representation (KSR-64)
+
+The linear/synergy trade-off is **closed**: one sparse group-lasso over
+[linear, pairwise] terms ties linear on linear tasks (-0.0006), captures synergy
+(+1.0196 over linear), and gains on mixed tasks (+0.3927). Stratified effect
+**+0.4706**, 95% CI [0.4421, 0.4991], **MDE 0.0407**, n=180, CONFIRMED.
+
+- Repository: https://github.com/cainstudio/cain-42-ksr61-sparse-representation
+- Power progression: KSR-61 pooled MDE 0.1420; KSR-62 0.0510; KSR-63 0.0506; KSR-64 0.0407.
+
 ## Complete raw archive
 
 All new raw evidence, code, scripts, reports, exploratory runs and nulls for
