@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.umbrella.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "repos": {
+  "cain-42-ksr43-compositional-compounding": "https://github.com/cainstudio/cain-42-ksr43-compositional-compounding",
+  "cain-42-ksr44-five-operator-chain": "https://github.com/cainstudio/cain-42-ksr44-five-operator-chain",
+  "cain-42-ksr45-memory-chain": "https://github.com/cainstudio/cain-42-ksr45-memory-chain",
+  "cain-42-ksr46-nonstationary-chain": "https://github.com/cainstudio/cain-42-ksr46-nonstationary-chain",
+  "cain-42-ksr47-hmm-adaptation": "https://github.com/cainstudio/cain-42-ksr47-hmm-adaptation",
+  "cain-42-ksr52-corpus-synthesis": "https://github.com/cainstudio/cain-42-ksr52-corpus-synthesis",
+  "cain-42-ksr48-51-synthesis-nulls": "https://github.com/cainstudio/cain-42-ksr48-51-synthesis-nulls",
+  "cain-42-compounding-engine": "https://github.com/cainstudio/cain-42-compounding-engine"
+ },
+ "studies": [
+  "cain-42-ksr43-compositional-compounding",
+  "cain-42-ksr44-five-operator-chain",
+  "cain-42-ksr45-memory-chain",
+  "cain-42-ksr46-nonstationary-chain",
+  "cain-42-ksr47-hmm-adaptation",
+  "cain-42-ksr52-corpus-synthesis",
+  "cain-42-ksr48-51-synthesis-nulls"
+ ]
+}
