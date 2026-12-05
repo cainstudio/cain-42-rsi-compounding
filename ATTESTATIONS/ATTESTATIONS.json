@@ -1,0 +1,7 @@
+{
+  "schema": "cain42.attestation_ledger.v1",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "external_reproductions": 0,
+  "attestations": [],
+  "note": "No independent reproduction exists yet. This file is updated only when a reviewer submits a signed attestation."
+}

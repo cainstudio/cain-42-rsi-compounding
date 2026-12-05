@@ -1,0 +1,60 @@
+name: Reproduction attempt
+description: Independently reproduce KSR-47 (HMM) or KSR-52 (synthesis) and record the result.
+title: "[Reproduction] KSR-XX — result"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+        Thank you for attempting an independent reproduction. Please do not accept
+        CAIN's own evaluator as the authority; run the repository verifier and
+        recompute the headline contrast from the raw rows.
+  - type: dropdown
+    id: study
+    attributes:
+      label: Study
+      options:
+        - KSR-47 — stochastic HMM adaptation
+        - KSR-52 — corpus-trained synthesis
+        - KSR-46 — deterministic non-stationary
+        - KSR-44/45 — acquisition chain
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Reproduced commit / release
+      placeholder: v1.0.0 or a commit SHA
+    validations:
+      required: true
+  - type: input
+    id: verifier
+    attributes:
+      label: Verifier result
+      placeholder: e.g. 10/10 checks passed
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and deviations
+      description: Report the recomputed effect, CI/MDE, and any deviation from the published numbers.
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      options:
+        - REPRODUCED
+        - PARTIALLY_REPRODUCED
+        - FAILED_TO_REPRODUCE
+        - BLOCKED
+    validations:
+      required: true
+  - type: input
+    id: identity
+    attributes:
+      label: Reviewer identity / affiliation (optional)

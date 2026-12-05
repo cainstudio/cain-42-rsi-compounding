@@ -1,0 +1,15 @@
+{
+  "schema": "cain42.reproduction_attestation.v1",
+  "study": "KSR-47|KSR-52",
+  "reviewer": "name or handle",
+  "affiliation": "optional",
+  "repo": "https://github.com/cainstudio/...",
+  "commit_or_release": "v1.0.0",
+  "verifier_output": "e.g. 10/10 checks passed",
+  "recomputed_effect": 0.0,
+  "ci95": [0.0, 0.0],
+  "mde80": 0.0,
+  "verdict": "REPRODUCED|PARTIALLY_REPRODUCED|FAILED_TO_REPRODUCE|BLOCKED",
+  "date_utc": "YYYY-MM-DDTHH:MM:SSZ",
+  "notes": "deviations, environment, limits"
+}
