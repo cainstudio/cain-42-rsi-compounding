@@ -59,3 +59,13 @@ Start with the three condition rows, then inspect the KSR-47 and KSR-52 raw
 data and verifiers. The strongest falsification target is the KSR-47
 large-effect contrast (MDE > SESOI) and the KSR-52 corpus/held-out motif
 distribution. Reproduction instructions are in each repo.
+
+## Complete raw archive
+
+All new raw evidence, code, scripts, reports, exploratory runs and nulls for
+**KSR-38 through KSR-60** are preserved in one archive repository:
+
+- https://github.com/cainstudio/cain-42-rsi-evidence-archive
+- 636 files; `MANIFEST.json` and Merkle root.
+- Excludes secrets, private salts, keys, database stores and pickles.
+- The curated repositories above remain the verified summaries; the archive is the raw record.
